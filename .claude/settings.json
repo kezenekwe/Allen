@@ -1,0 +1,14 @@
+{
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "echo '{\"systemMessage\": \"REMINDER: If you made meaningful changes this turn (new files, architecture decisions, schema changes, feature completions), update /Users/kachi/Code/allen/CLAUDE.md to reflect the current project state.\"}'"
+          }
+        ]
+      }
+    ]
+  }
+}
